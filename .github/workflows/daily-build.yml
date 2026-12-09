@@ -4,10 +4,10 @@ on:
   schedule:
     # This runs at 00:00 UTC (Midnight) every day.
     # For Malaysia time (UTC+8), this triggers at 8:00 AM.
-    - cron: '0 0 * * *'
-    
+    - cron: "0 0 * * *"
+
   # This line allows you to trigger the build manually by clicking a button in GitHub
-  workflow_dispatch: 
+  workflow_dispatch:
 
 jobs:
   build:
