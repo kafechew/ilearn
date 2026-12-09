@@ -10,7 +10,10 @@ const icons = import.meta.glob<{
   default: (_props: Record<string, unknown>) => unknown;
 }>("/src/assets/icons/socials/*.svg");
 
-const pageUrl = Astro.url;
+const pageUrl = new URL(
+  `${Astro.url.pathname}${Astro.url.search}`,
+  config.site.url
+);
 
 const platformLabel = (name: string) =>
   name.charAt(0).toUpperCase() + name.slice(1);

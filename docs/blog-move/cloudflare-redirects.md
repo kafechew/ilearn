@@ -1,97 +1,64 @@
-# Cloudflare Redirect Configuration for blog.kheai.com Migration
+# Redirects for blog.kheai.com
 
-## Overview
+Move requests for this blog from `www.kheai.com` to `https://blog.kheai.com`.
+The path and the query string stay the same. Every rule is a 301.
 
-This document describes how to configure Cloudflare to redirect traffic from `www.kheai.com` to `blog.kheai.com`.
+These files are an inventory and a paste-ready config. They are not wired into
+the build, and copying `vercel.json` to the project root is what would turn
+the Vercel rules on. Do not enable either side while the target host still
+redirects back to the source host. That loops.
 
-**Old domain:** `www.kheai.com`
-**New domain:** `blog.kheai.com`
+## Files
 
-## Option 1: Single Redirect Rule (Recommended)
+| File | Use |
+| --- | --- |
+| `redirect-map.json` | Checked list of current paths |
+| `cloudflare-redirects.yaml` | One dynamic Redirect Rule, plus the same list |
+| `cloudflare-bulk-redirects.csv` | Cloudflare Bulk Redirects import |
+| `vercel.json` | Host-locked redirects, kept in this folder on purpose |
 
-Create one redirect rule in Cloudflare Dashboard:
-
-1. Navigate to **Cloudflare Dashboard** > **kheai.com zone** > **Rules** > **Redirect Rules**
-2. Click **Create rule**
-3. Configure:
-
-   **Rule name:** `Redirect www.kheai.com to blog.kheai.com`
-   
-   **When incoming requests match...**
-   - Field: `Hostname`
-   - Operator: `equals`
-   - Value: `www.kheai.com`
-   
-   **Then**
-   - Type: `Dynamic URL`
-   - Expression: `concat("https://blog.kheai.com", http.request.uri.path)`
-   - Status code: `301 - Permanent Redirect`
-
-This single rule handles all paths and preserves query strings automatically.
-
-## Option 2: Bulk Redirects via API
-
-Use the Cloudflare API to create bulk redirects:
+`scripts/check-redirects.mjs` reads the posts collection and fails unless every
+published post is in the map, the other files match it, and no rule points
+back at `www.kheai.com`.
 
 ```bash
-# Create a bulk redirect list
-curl -X POST "https://api.cloudflare.com/client/v4/zones/{zone_id}/bulk_redirects" \
-  -H "Authorization: Bearer {api_token}" \
-  -H "Content-Type: application/json" \
-  --data '{
-    "redirects": [
-      {
-        "source_url": "www.kheai.com/*",
-        "target_url": "https://blog.kheai.com/$1",
-        "status_code": 301
-      }
-    ]
-  }'
+npx pnpm@latest check:redirects
 ```
 
-## Option 3: Page Rules (Legacy)
+Draft posts are not public URLs, so they are not in the map. Tag pages and
+extra post-list pages are not listed one by one. The dynamic rule and the
+Vercel catch-all (`/:path*`, only when the host is `www.kheai.com`) cover them.
 
-1. Navigate to **Cloudflare Dashboard** > **kheai.com zone** > **Rules** > **Page Rules**
-2. Create a page rule:
+## Cloudflare (preferred)
 
-   **URL pattern:** `www.kheai.com/*`
-   
-   **Settings:**
-   - Forwarding URL
-   - Status code: 301 - Permanent Redirect
-   - Destination URL: `https://blog.kheai.com/$1`
+In the zone that serves `www.kheai.com`: **Rules** → **Redirect Rules** →
+**Create rule**.
 
-## Post Path Patterns
+- Match: Hostname equals `www.kheai.com`
+- Then: Dynamic
+- Expression: `concat("https://blog.kheai.com", http.request.uri.path)`
+- Status: 301
+- Preserve query string
 
-The blog uses Astro with the following URL structure:
+That one rule covers every path. To import the explicit list instead, use
+**Bulk Redirects** and `cloudflare-bulk-redirects.csv` (`include_subdomains`
+and `subpath_matching` are false, so a rule cannot swallow another host).
 
-| Old URL | New URL |
-|---------|---------|
-| `www.kheai.com/` | `blog.kheai.com/` |
-| `www.kheai.com/posts/{slug}/` | `blog.kheai.com/posts/{slug}/` |
-| `www.kheai.com/about/` | `blog.kheai.com/about/` |
-| `www.kheai.com/archives/` | `blog.kheai.com/archives/` |
-| `www.kheai.com/rss.xml` | `blog.kheai.com/rss.xml` |
+## Vercel
 
-The single catch-all redirect rule handles all these patterns.
+`vercel.json` in this folder is not the project config. Each rule requires
+host `www.kheai.com`, so a request that already arrived on `blog.kheai.com`
+is not redirected again. Vercel permanent redirects use status 308. The
+Cloudflare rules use 301. Both are permanent.
 
-## Verification Steps
+## After the rules are on
 
-After configuring redirects, verify:
+```bash
+curl -I https://www.kheai.com/posts/0000-life-os/
+curl -I "https://www.kheai.com/?foo=bar"
+curl -I https://www.kheai.com/rss.xml
+```
 
-1. **Homepage redirect:** `curl -I https://www.kheai.com/` should return 301 with `Location: https://blog.kheai.com/`
-
-2. **Post redirect:** `curl -I https://www.kheai.com/posts/example-post/` should return 301 with `Location: https://blog.kheai.com/posts/example-post/`
-
-3. **Query string preservation:** `curl -I "https://www.kheai.com/?foo=bar"` should redirect to `https://blog.kheai.com/?foo=bar`
-
-4. **RSS feed:** `curl -I https://www.kheai.com/rss.xml` should redirect to `https://blog.kheai.com/rss.xml`
-
-## DNS Considerations
-
-- Ensure `www.kheai.com` DNS record exists (CNAME or A record pointing to the Vercel/Cloudflare deployment)
-- The redirect rule will intercept requests and redirect before they reach the origin
-
-## Rollback
-
-To rollback, simply delete the redirect rule in Cloudflare Dashboard.
+Expect `301` or `308` to the same path on `https://blog.kheai.com`, with the
+query string kept. A request to `https://blog.kheai.com/` must not redirect
+back.

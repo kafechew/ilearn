@@ -1,0 +1,910 @@
+{
+  "redirects": [
+    {
+      "source": "/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/",
+      "permanent": true
+    },
+    {
+      "source": "/about/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/about/",
+      "permanent": true
+    },
+    {
+      "source": "/archives/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/archives/",
+      "permanent": true
+    },
+    {
+      "source": "/og.png",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/og.png",
+      "permanent": true
+    },
+    {
+      "source": "/posts/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/0000-life-os/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/0000-life-os/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/0001-kheai-protocol-systemic-autonomy-architecture/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/0001-kheai-protocol-systemic-autonomy-architecture/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/0002-freedom-architect-guide-recompiling-heart-sutra/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/0002-freedom-architect-guide-recompiling-heart-sutra/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/0003-21-principles-of-daily-liberation/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/0003-21-principles-of-daily-liberation/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/0004-three-brains-internal-alignment/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/0004-three-brains-internal-alignment/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/1001-prolonged-fasting/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/1001-prolonged-fasting/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2001-genesis-asset/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/2001-genesis-asset/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2911-bitcoin-trap/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/2911-bitcoin-trap/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/3001-intimacy-relationships-dissipative-system-degrades/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/3001-intimacy-relationships-dissipative-system-degrades/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/4001-one-person-startup-stack/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/4001-one-person-startup-stack/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/4002-one-person-company-minimalist-playbook/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/4002-one-person-company-minimalist-playbook/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/4003-proactive-redudancy/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/4003-proactive-redudancy/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/4004-mbot-graduate-to-professional-technologist/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/4004-mbot-graduate-to-professional-technologist/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/4005-mbot-pro-assessment/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/4005-mbot-pro-assessment/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/5010-gitnexus-graphify-llm-wiki/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/5010-gitnexus-graphify-llm-wiki/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/5011-quicktime-screen-recording-system-sound-fixed/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/5011-quicktime-screen-recording-system-sound-fixed/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/5012-llm-wiki-knowledge-graph-transformer-kgt/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/5012-llm-wiki-knowledge-graph-transformer-kgt/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/6004-build-npm-package/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/6004-build-npm-package/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/6005-fixed-env-gitignore-nightmares/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/6005-fixed-env-gitignore-nightmares/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/6097-unified-typescript-architecture/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/6097-unified-typescript-architecture/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/6098-unified-cloud-architecture-infrastructure-fullstack-typescript/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/6098-unified-cloud-architecture-infrastructure-fullstack-typescript/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/6099-meteor-todo-tutorial-unofficial/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/6099-meteor-todo-tutorial-unofficial/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/6101-meteor-to-nestjs-enterprise/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/6101-meteor-to-nestjs-enterprise/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/6102-env-setup-nx-workspace/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/6102-env-setup-nx-workspace/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/6103-typescript-decorators-nestjs-di-module-system/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/6103-typescript-decorators-nestjs-di-module-system/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/6104-database-postgresql-typeorm-entities-migrations/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/6104-database-postgresql-typeorm-entities-migrations/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/6105-production-hardening-config-logging-security/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/6105-production-hardening-config-logging-security/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/6106-cqrs-enterprise-request-pipeline/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/6106-cqrs-enterprise-request-pipeline/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/6107-graphql-api-nextjs-frontend/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/6107-graphql-api-nextjs-frontend/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/6108-authentication-guards-security-patterns/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/6108-authentication-guards-security-patterns/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/6109-extended-auth-email-secured-tokens-2fa/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/6109-extended-auth-email-secured-tokens-2fa/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/6110-case-study-1-tag-module-complete-9-step-build/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/6110-case-study-1-tag-module-complete-9-step-build/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/6111-case-study-2-todo-module-fk-auth-dataloader/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/6111-case-study-2-todo-module-fk-auth-dataloader/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/6112-testing-unit-e2e/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/6112-testing-unit-e2e/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/6113-queues-real-time/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/6113-queues-real-time/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/6114-advanced-data-patterns-column-transformers-audit-shared-libraries/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/6114-advanced-data-patterns-column-transformers-audit-shared-libraries/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/6115-multi-tenancy-rbac/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/6115-multi-tenancy-rbac/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/6116-dual-app-portal-api-platform-interceptor/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/6116-dual-app-portal-api-platform-interceptor/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/6117-media-library-s3-presigned-urls/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/6117-media-library-s3-presigned-urls/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/6118-affiliate-referral-tree-materialized-path/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/6118-affiliate-referral-tree-materialized-path/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/6119-git-workflow-cicd-deployment/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/6119-git-workflow-cicd-deployment/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/6120-production-deployment-ecs-rds-elasticache/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/6120-production-deployment-ecs-rds-elasticache/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/6121-claude-code-ai-development-layer/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/6121-claude-code-ai-development-layer/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/6122-github-mcp-clickuplark-project-management-integration/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/6122-github-mcp-clickuplark-project-management-integration/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/6123-memory-knowledge-graphs-code-intelligence/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/6123-memory-knowledge-graphs-code-intelligence/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/6124-tech-lead-sdlc-daily-workflow/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/6124-tech-lead-sdlc-daily-workflow/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/6125-README/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/6125-README/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/6911-5-levels-of-ai-complexity/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/6911-5-levels-of-ai-complexity/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/9101-automated-blog-publishing-astro-paper-github-actions-vercel-deploy-hook/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/9101-automated-blog-publishing-astro-paper-github-actions-vercel-deploy-hook/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/adding-new-posts-in-astropaper-theme/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/adding-new-posts-in-astropaper-theme/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/adding-telegram-access-to-popebot/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/adding-telegram-access-to-popebot/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/after-awakening-still-sick-in-debt-in-family/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/after-awakening-still-sick-in-debt-in-family/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/agent-as-a-service-aaas/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/agent-as-a-service-aaas/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/agentic-automation-startup-ideation-blueprint/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/agentic-automation-startup-ideation-blueprint/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/agentic-stack-mcp-cli-skill/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/agentic-stack-mcp-cli-skill/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/ai-agents-citizens-internet-agentic-social-network/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/ai-agents-citizens-internet-agentic-social-network/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/ai-autonomy-trap-human-in-the-loop-dev-bounty-scouter/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/ai-autonomy-trap-human-in-the-loop-dev-bounty-scouter/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/ai-llusion-stop-chasing-tools-start-building-moats/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/ai-llusion-stop-chasing-tools-start-building-moats/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/ai-startups-survival-agents-moats-post-saas-reality/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/ai-startups-survival-agents-moats-post-saas-reality/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/all-my-money-got-locked/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/all-my-money-got-locked/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/astro-paper-2/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/astro-paper-2/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/astro-paper-v3/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/astro-paper-v3/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/astro-paper-v4/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/astro-paper-v4/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/astro-paper-v5/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/astro-paper-v5/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/astro-paper-v6/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/astro-paper-v6/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/becoming-a-lightning-service-provider/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/becoming-a-lightning-service-provider/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/bitcoin-knowledge-quiz-intro/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/bitcoin-knowledge-quiz-intro/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/bitcoin-lightning-liquidity-service-provider/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/bitcoin-lightning-liquidity-service-provider/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/bitcoin-medium-of-exchange/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/bitcoin-medium-of-exchange/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/bitcoin-store-of-value/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/bitcoin-store-of-value/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/bitcoin-treasury-dashboard-intro/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/bitcoin-treasury-dashboard-intro/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/bitcoin-treasury-microbusiness/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/bitcoin-treasury-microbusiness/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/building-your-first-ai-agent-skill-get-cryptocurrency-price/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/building-your-first-ai-agent-skill-get-cryptocurrency-price/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/built-nostr-ai-agent-meteor-blaze-ndk-bolt11/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/built-nostr-ai-agent-meteor-blaze-ndk-bolt11/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/complexity-tax-right-web-framework-solo-founder/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/complexity-tax-right-web-framework-solo-founder/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/customizing-astropaper-theme-color-schemes/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/customizing-astropaper-theme-color-schemes/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/databases-vs-vector-db-embedding/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/databases-vs-vector-db-embedding/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/dev-gheiagrid-auth0-snowflake-solana-devto-earth-day-challenge/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/dev-gheiagrid-auth0-snowflake-solana-devto-earth-day-challenge/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/digital-metaphysics-of-ai-agentic-framework/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/digital-metaphysics-of-ai-agentic-framework/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/dont-be-ai-consumer-be-an-agent-owner/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/dont-be-ai-consumer-be-an-agent-owner/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/drifting-sprinting-time-management-trap-4000-week-paradox/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/drifting-sprinting-time-management-trap-4000-week-paradox/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/edge-ai-small-language-models-local-intelligence/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/edge-ai-small-language-models-local-intelligence/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/examples/how-do-i-develop-my-portfolio-and-blog/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/examples/how-do-i-develop-my-portfolio-and-blog/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/examples/how-do-i-develop-my-terminal-portfolio-website-with-react/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/examples/how-do-i-develop-my-terminal-portfolio-website-with-react/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/examples/tailwind-typography/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/examples/tailwind-typography/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/from-export-to-env-file-meteor-security-dev/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/from-export-to-env-file-meteor-security-dev/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/from-zero-to-prize-hunter-winning-dev-to-challenges-free-ai-stack/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/from-zero-to-prize-hunter-winning-dev-to-challenges-free-ai-stack/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/github-copilot-free-guide-2026/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/github-copilot-free-guide-2026/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/heart-sutra-living-beyond-the-self/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/heart-sutra-living-beyond-the-self/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/high-tech-farmer-philosopher/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/high-tech-farmer-philosopher/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/how-lightning-network-works/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/how-lightning-network-works/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/how-to-configure-astropaper-theme/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/how-to-configure-astropaper-theme/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/how-to-file-income-tax-sole-proprietor-rental-malaysia/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/how-to-file-income-tax-sole-proprietor-rental-malaysia/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/how-to-integrate-giscus-comments/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/how-to-integrate-giscus-comments/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/how-to-update-dependencies/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/how-to-update-dependencies/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/hunting-signals-nostr-zap-intelligence-v0.1/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/hunting-signals-nostr-zap-intelligence-v0.1/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/individual-playbook-thriving-in-ai-age/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/individual-playbook-thriving-in-ai-age/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/intelligence-infrastructure-age/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/intelligence-infrastructure-age/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/kheai-ideation-autonomous-agency/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/kheai-ideation-autonomous-agency/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/kheai-story-chat-ai-accounting/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/kheai-story-chat-ai-accounting/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/level-up-edge-of-local-slm-ai/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/level-up-edge-of-local-slm-ai/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/local-ai-employee-openclaw-gemma-4-llm-wiki-rpi/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/local-ai-employee-openclaw-gemma-4-llm-wiki-rpi/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/local-bitcoin-economy-sea/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/local-bitcoin-economy-sea/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/local-first-self-learning-rag-ai-on-rpi/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/local-first-self-learning-rag-ai-on-rpi/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/lqwd-the-tightning-native-bitcoin-corporation/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/lqwd-the-tightning-native-bitcoin-corporation/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/managing-lightning-liquidity/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/managing-lightning-liquidity/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/mastering-gemini-api-2026/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/mastering-gemini-api-2026/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/maximize-google-gemini-free-tier-for-autonomous-ai-agents/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/maximize-google-gemini-free-tier-for-autonomous-ai-agents/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/meteor-blaze-dev-hunter-2026-stack-landscape/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/meteor-blaze-dev-hunter-2026-stack-landscape/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/michael-saylor-bitcoin-tradecraft-from-skeptic-to-strategist/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/michael-saylor-bitcoin-tradecraft-from-skeptic-to-strategist/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/mind-sovereign-protocol/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/mind-sovereign-protocol/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/monetizing-lightning-tools-microservices/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/monetizing-lightning-tools-microservices/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/mongodb-atlas-setup-guide-free-tier/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/mongodb-atlas-setup-guide-free-tier/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/my-ai-agent-framework-for-raspberry-pi-4b-8gb-ram/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/my-ai-agent-framework-for-raspberry-pi-4b-8gb-ram/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/no-self-no-other/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/no-self-no-other/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/nostr-nip-05-verification/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/nostr-nip-05-verification/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/openclaw-apr-2026-issues-solutions/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/openclaw-apr-2026-issues-solutions/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/openclaw-for-newbie-capabilities-misconceptions-costs/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/openclaw-for-newbie-capabilities-misconceptions-costs/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/openclaw-illusion-first-principles-audit-startup-blueprint/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/openclaw-illusion-first-principles-audit-startup-blueprint/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/plug-and-play-bitcoin-lightning-ai-nodes-in-a-box/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/plug-and-play-bitcoin-lightning-ai-nodes-in-a-box/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/popebot-build-failed-permission-denied/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/popebot-build-failed-permission-denied/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/popebot-the-gitops-native-agent-framework/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/popebot-the-gitops-native-agent-framework/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/pragmatic-dev-prize-hunter-masterclass-in-hacking-hackathons/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/pragmatic-dev-prize-hunter-masterclass-in-hacking-hackathons/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/predefined-color-schemes/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/predefined-color-schemes/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/protocol-distillation-resilient-knowledge-architecture/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/protocol-distillation-resilient-knowledge-architecture/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/prs-transfer-fsmone/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/prs-transfer-fsmone/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/raspberry-pi-4b-to-host-ai-agent-guide/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/raspberry-pi-4b-to-host-ai-agent-guide/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/run-popebot-local-qwen-3.5-2b-rpi/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/run-popebot-local-qwen-3.5-2b-rpi/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/setting-dates-via-git-hooks/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/setting-dates-via-git-hooks/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/software-vs-ai-agent-and-hybrid-future/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/software-vs-ai-agent-and-hybrid-future/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/ssm-llp-plt-ultimate-guide-beginners-malaysia/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/ssm-llp-plt-ultimate-guide-beginners-malaysia/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/ssm-register-sole-proprietor-open-maybank-sme-account/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/ssm-register-sole-proprietor-open-maybank-sme-account/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/startup-illusion-killer-build-defensible-business-ai-age/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/startup-illusion-killer-build-defensible-business-ai-age/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/step-by-step-guide-to-setup-popebot-in-my-rpi/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/step-by-step-guide-to-setup-popebot-in-my-rpi/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/tech-analysis-local-slm-deployment-rpi/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/tech-analysis-local-slm-deployment-rpi/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/traded-slm-intelligence-for-raw-speed/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/traded-slm-intelligence-for-raw-speed/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/v8-fatal-upgrade-popebot-v1.2.73-beta.35/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/v8-fatal-upgrade-popebot-v1.2.73-beta.35/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/vibe-coding-illusion-why-ai-frameworks-dont-replace-deep-tech-knowledge/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/vibe-coding-illusion-why-ai-frameworks-dont-replace-deep-tech-knowledge/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/what-is-money-really/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/what-is-money-really/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/why-bitcoin-was-inevitable/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/why-bitcoin-was-inevitable/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/why-luno-is-best-way-to-buy-bitcoin-in-malaysia/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/posts/why-luno-is-best-way-to-buy-bitcoin-in-malaysia/",
+      "permanent": true
+    },
+    {
+      "source": "/robots.txt",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/robots.txt",
+      "permanent": true
+    },
+    {
+      "source": "/rss.xml",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/rss.xml",
+      "permanent": true
+    },
+    {
+      "source": "/search/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/search/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "www.kheai.com" }],
+      "destination": "https://blog.kheai.com/:path*",
+      "permanent": true
+    }
+  ]
+}
