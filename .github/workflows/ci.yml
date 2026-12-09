@@ -42,5 +42,8 @@ jobs:
       - name: "📝 Checking code format"
         run: pnpm run format:check
 
+      - name: "🔎 Check redirect map"
+        run: pnpm run check:redirects
+
       - name: "🚀 Build the project"
         run: pnpm run build

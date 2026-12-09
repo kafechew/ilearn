@@ -1,28 +1,622 @@
-# Cloudflare Redirect Rules for blog.kheai.com migration
-# Source: www.kheai.com -> blog.kheai.com
-# 
-# Usage:
-# 1. Go to Cloudflare Dashboard > kheai.com zone > Rules > Redirect Rules
-# 2. Create a new "Bulk Redirect" or individual redirect rules
-# 3. Import this file or manually configure the rules
+# Cloudflare Redirect Rules for moving this blog.
+# Source host: www.kheai.com
+# Target origin: https://blog.kheai.com
 #
-# Note: This file is for reference/manual import. Cloudflare supports
-# bulk redirects via API or the "Bulk Redirects" feature.
-#
-# For single rule approach, use:
-# - If the hostname is www.kheai.com, redirect all requests to blog.kheai.com
-# - Preserve the path and query string
+# Create the dynamic rule on the zone that serves www.kheai.com.
+# It keeps the path and the query string, including URLs added later.
+# The redirects list is the current inventory (posts, feeds, and top-level pages).
+# Do not add a rule that sends the target host back to the source host.
+# Nothing in this directory is applied by a deploy.
 
-redirects:
-  # Catch-all: Redirect all www.kheai.com traffic to blog.kheai.com
-  # This handles posts, pages, and all other paths
-  - from: "www.kheai.com/*"
-    to: "https://blog.kheai.com/$1"
+dynamic:
+  when:
+    field: hostname
+    op: equals
+    value: www.kheai.com
+  then:
+    type: dynamic
+    expression: concat("https://blog.kheai.com", http.request.uri.path)
     status: 301
     preserve_query_string: true
 
-  # Specific post path patterns (examples, the catch-all above handles all)
-  # Posts follow the pattern: /posts/{slug}/
-  # - from: "www.kheai.com/posts/:slug/"
-  #   to: "https://blog.kheai.com/posts/:slug/"
-  #   status: 301
+redirects:
+  - from: "www.kheai.com/"
+    to: "https://blog.kheai.com/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/about/"
+    to: "https://blog.kheai.com/about/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/archives/"
+    to: "https://blog.kheai.com/archives/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/og.png"
+    to: "https://blog.kheai.com/og.png"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/"
+    to: "https://blog.kheai.com/posts/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/0000-life-os/"
+    to: "https://blog.kheai.com/posts/0000-life-os/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/0001-kheai-protocol-systemic-autonomy-architecture/"
+    to: "https://blog.kheai.com/posts/0001-kheai-protocol-systemic-autonomy-architecture/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/0002-freedom-architect-guide-recompiling-heart-sutra/"
+    to: "https://blog.kheai.com/posts/0002-freedom-architect-guide-recompiling-heart-sutra/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/0003-21-principles-of-daily-liberation/"
+    to: "https://blog.kheai.com/posts/0003-21-principles-of-daily-liberation/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/0004-three-brains-internal-alignment/"
+    to: "https://blog.kheai.com/posts/0004-three-brains-internal-alignment/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/1001-prolonged-fasting/"
+    to: "https://blog.kheai.com/posts/1001-prolonged-fasting/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/2001-genesis-asset/"
+    to: "https://blog.kheai.com/posts/2001-genesis-asset/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/2911-bitcoin-trap/"
+    to: "https://blog.kheai.com/posts/2911-bitcoin-trap/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/3001-intimacy-relationships-dissipative-system-degrades/"
+    to: "https://blog.kheai.com/posts/3001-intimacy-relationships-dissipative-system-degrades/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/4001-one-person-startup-stack/"
+    to: "https://blog.kheai.com/posts/4001-one-person-startup-stack/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/4002-one-person-company-minimalist-playbook/"
+    to: "https://blog.kheai.com/posts/4002-one-person-company-minimalist-playbook/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/4003-proactive-redudancy/"
+    to: "https://blog.kheai.com/posts/4003-proactive-redudancy/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/4004-mbot-graduate-to-professional-technologist/"
+    to: "https://blog.kheai.com/posts/4004-mbot-graduate-to-professional-technologist/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/4005-mbot-pro-assessment/"
+    to: "https://blog.kheai.com/posts/4005-mbot-pro-assessment/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/5010-gitnexus-graphify-llm-wiki/"
+    to: "https://blog.kheai.com/posts/5010-gitnexus-graphify-llm-wiki/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/5011-quicktime-screen-recording-system-sound-fixed/"
+    to: "https://blog.kheai.com/posts/5011-quicktime-screen-recording-system-sound-fixed/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/5012-llm-wiki-knowledge-graph-transformer-kgt/"
+    to: "https://blog.kheai.com/posts/5012-llm-wiki-knowledge-graph-transformer-kgt/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/6004-build-npm-package/"
+    to: "https://blog.kheai.com/posts/6004-build-npm-package/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/6005-fixed-env-gitignore-nightmares/"
+    to: "https://blog.kheai.com/posts/6005-fixed-env-gitignore-nightmares/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/6097-unified-typescript-architecture/"
+    to: "https://blog.kheai.com/posts/6097-unified-typescript-architecture/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/6098-unified-cloud-architecture-infrastructure-fullstack-typescript/"
+    to: "https://blog.kheai.com/posts/6098-unified-cloud-architecture-infrastructure-fullstack-typescript/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/6099-meteor-todo-tutorial-unofficial/"
+    to: "https://blog.kheai.com/posts/6099-meteor-todo-tutorial-unofficial/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/6101-meteor-to-nestjs-enterprise/"
+    to: "https://blog.kheai.com/posts/6101-meteor-to-nestjs-enterprise/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/6102-env-setup-nx-workspace/"
+    to: "https://blog.kheai.com/posts/6102-env-setup-nx-workspace/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/6103-typescript-decorators-nestjs-di-module-system/"
+    to: "https://blog.kheai.com/posts/6103-typescript-decorators-nestjs-di-module-system/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/6104-database-postgresql-typeorm-entities-migrations/"
+    to: "https://blog.kheai.com/posts/6104-database-postgresql-typeorm-entities-migrations/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/6105-production-hardening-config-logging-security/"
+    to: "https://blog.kheai.com/posts/6105-production-hardening-config-logging-security/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/6106-cqrs-enterprise-request-pipeline/"
+    to: "https://blog.kheai.com/posts/6106-cqrs-enterprise-request-pipeline/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/6107-graphql-api-nextjs-frontend/"
+    to: "https://blog.kheai.com/posts/6107-graphql-api-nextjs-frontend/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/6108-authentication-guards-security-patterns/"
+    to: "https://blog.kheai.com/posts/6108-authentication-guards-security-patterns/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/6109-extended-auth-email-secured-tokens-2fa/"
+    to: "https://blog.kheai.com/posts/6109-extended-auth-email-secured-tokens-2fa/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/6110-case-study-1-tag-module-complete-9-step-build/"
+    to: "https://blog.kheai.com/posts/6110-case-study-1-tag-module-complete-9-step-build/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/6111-case-study-2-todo-module-fk-auth-dataloader/"
+    to: "https://blog.kheai.com/posts/6111-case-study-2-todo-module-fk-auth-dataloader/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/6112-testing-unit-e2e/"
+    to: "https://blog.kheai.com/posts/6112-testing-unit-e2e/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/6113-queues-real-time/"
+    to: "https://blog.kheai.com/posts/6113-queues-real-time/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/6114-advanced-data-patterns-column-transformers-audit-shared-libraries/"
+    to: "https://blog.kheai.com/posts/6114-advanced-data-patterns-column-transformers-audit-shared-libraries/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/6115-multi-tenancy-rbac/"
+    to: "https://blog.kheai.com/posts/6115-multi-tenancy-rbac/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/6116-dual-app-portal-api-platform-interceptor/"
+    to: "https://blog.kheai.com/posts/6116-dual-app-portal-api-platform-interceptor/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/6117-media-library-s3-presigned-urls/"
+    to: "https://blog.kheai.com/posts/6117-media-library-s3-presigned-urls/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/6118-affiliate-referral-tree-materialized-path/"
+    to: "https://blog.kheai.com/posts/6118-affiliate-referral-tree-materialized-path/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/6119-git-workflow-cicd-deployment/"
+    to: "https://blog.kheai.com/posts/6119-git-workflow-cicd-deployment/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/6120-production-deployment-ecs-rds-elasticache/"
+    to: "https://blog.kheai.com/posts/6120-production-deployment-ecs-rds-elasticache/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/6121-claude-code-ai-development-layer/"
+    to: "https://blog.kheai.com/posts/6121-claude-code-ai-development-layer/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/6122-github-mcp-clickuplark-project-management-integration/"
+    to: "https://blog.kheai.com/posts/6122-github-mcp-clickuplark-project-management-integration/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/6123-memory-knowledge-graphs-code-intelligence/"
+    to: "https://blog.kheai.com/posts/6123-memory-knowledge-graphs-code-intelligence/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/6124-tech-lead-sdlc-daily-workflow/"
+    to: "https://blog.kheai.com/posts/6124-tech-lead-sdlc-daily-workflow/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/6125-README/"
+    to: "https://blog.kheai.com/posts/6125-README/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/6911-5-levels-of-ai-complexity/"
+    to: "https://blog.kheai.com/posts/6911-5-levels-of-ai-complexity/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/9101-automated-blog-publishing-astro-paper-github-actions-vercel-deploy-hook/"
+    to: "https://blog.kheai.com/posts/9101-automated-blog-publishing-astro-paper-github-actions-vercel-deploy-hook/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/adding-new-posts-in-astropaper-theme/"
+    to: "https://blog.kheai.com/posts/adding-new-posts-in-astropaper-theme/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/adding-telegram-access-to-popebot/"
+    to: "https://blog.kheai.com/posts/adding-telegram-access-to-popebot/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/after-awakening-still-sick-in-debt-in-family/"
+    to: "https://blog.kheai.com/posts/after-awakening-still-sick-in-debt-in-family/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/agent-as-a-service-aaas/"
+    to: "https://blog.kheai.com/posts/agent-as-a-service-aaas/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/agentic-automation-startup-ideation-blueprint/"
+    to: "https://blog.kheai.com/posts/agentic-automation-startup-ideation-blueprint/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/agentic-stack-mcp-cli-skill/"
+    to: "https://blog.kheai.com/posts/agentic-stack-mcp-cli-skill/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/ai-agents-citizens-internet-agentic-social-network/"
+    to: "https://blog.kheai.com/posts/ai-agents-citizens-internet-agentic-social-network/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/ai-autonomy-trap-human-in-the-loop-dev-bounty-scouter/"
+    to: "https://blog.kheai.com/posts/ai-autonomy-trap-human-in-the-loop-dev-bounty-scouter/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/ai-llusion-stop-chasing-tools-start-building-moats/"
+    to: "https://blog.kheai.com/posts/ai-llusion-stop-chasing-tools-start-building-moats/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/ai-startups-survival-agents-moats-post-saas-reality/"
+    to: "https://blog.kheai.com/posts/ai-startups-survival-agents-moats-post-saas-reality/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/all-my-money-got-locked/"
+    to: "https://blog.kheai.com/posts/all-my-money-got-locked/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/astro-paper-2/"
+    to: "https://blog.kheai.com/posts/astro-paper-2/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/astro-paper-v3/"
+    to: "https://blog.kheai.com/posts/astro-paper-v3/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/astro-paper-v4/"
+    to: "https://blog.kheai.com/posts/astro-paper-v4/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/astro-paper-v5/"
+    to: "https://blog.kheai.com/posts/astro-paper-v5/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/astro-paper-v6/"
+    to: "https://blog.kheai.com/posts/astro-paper-v6/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/becoming-a-lightning-service-provider/"
+    to: "https://blog.kheai.com/posts/becoming-a-lightning-service-provider/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/bitcoin-knowledge-quiz-intro/"
+    to: "https://blog.kheai.com/posts/bitcoin-knowledge-quiz-intro/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/bitcoin-lightning-liquidity-service-provider/"
+    to: "https://blog.kheai.com/posts/bitcoin-lightning-liquidity-service-provider/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/bitcoin-medium-of-exchange/"
+    to: "https://blog.kheai.com/posts/bitcoin-medium-of-exchange/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/bitcoin-store-of-value/"
+    to: "https://blog.kheai.com/posts/bitcoin-store-of-value/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/bitcoin-treasury-dashboard-intro/"
+    to: "https://blog.kheai.com/posts/bitcoin-treasury-dashboard-intro/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/bitcoin-treasury-microbusiness/"
+    to: "https://blog.kheai.com/posts/bitcoin-treasury-microbusiness/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/building-your-first-ai-agent-skill-get-cryptocurrency-price/"
+    to: "https://blog.kheai.com/posts/building-your-first-ai-agent-skill-get-cryptocurrency-price/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/built-nostr-ai-agent-meteor-blaze-ndk-bolt11/"
+    to: "https://blog.kheai.com/posts/built-nostr-ai-agent-meteor-blaze-ndk-bolt11/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/complexity-tax-right-web-framework-solo-founder/"
+    to: "https://blog.kheai.com/posts/complexity-tax-right-web-framework-solo-founder/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/customizing-astropaper-theme-color-schemes/"
+    to: "https://blog.kheai.com/posts/customizing-astropaper-theme-color-schemes/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/databases-vs-vector-db-embedding/"
+    to: "https://blog.kheai.com/posts/databases-vs-vector-db-embedding/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/dev-gheiagrid-auth0-snowflake-solana-devto-earth-day-challenge/"
+    to: "https://blog.kheai.com/posts/dev-gheiagrid-auth0-snowflake-solana-devto-earth-day-challenge/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/digital-metaphysics-of-ai-agentic-framework/"
+    to: "https://blog.kheai.com/posts/digital-metaphysics-of-ai-agentic-framework/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/dont-be-ai-consumer-be-an-agent-owner/"
+    to: "https://blog.kheai.com/posts/dont-be-ai-consumer-be-an-agent-owner/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/drifting-sprinting-time-management-trap-4000-week-paradox/"
+    to: "https://blog.kheai.com/posts/drifting-sprinting-time-management-trap-4000-week-paradox/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/edge-ai-small-language-models-local-intelligence/"
+    to: "https://blog.kheai.com/posts/edge-ai-small-language-models-local-intelligence/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/examples/how-do-i-develop-my-portfolio-and-blog/"
+    to: "https://blog.kheai.com/posts/examples/how-do-i-develop-my-portfolio-and-blog/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/examples/how-do-i-develop-my-terminal-portfolio-website-with-react/"
+    to: "https://blog.kheai.com/posts/examples/how-do-i-develop-my-terminal-portfolio-website-with-react/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/examples/tailwind-typography/"
+    to: "https://blog.kheai.com/posts/examples/tailwind-typography/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/from-export-to-env-file-meteor-security-dev/"
+    to: "https://blog.kheai.com/posts/from-export-to-env-file-meteor-security-dev/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/from-zero-to-prize-hunter-winning-dev-to-challenges-free-ai-stack/"
+    to: "https://blog.kheai.com/posts/from-zero-to-prize-hunter-winning-dev-to-challenges-free-ai-stack/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/github-copilot-free-guide-2026/"
+    to: "https://blog.kheai.com/posts/github-copilot-free-guide-2026/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/heart-sutra-living-beyond-the-self/"
+    to: "https://blog.kheai.com/posts/heart-sutra-living-beyond-the-self/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/high-tech-farmer-philosopher/"
+    to: "https://blog.kheai.com/posts/high-tech-farmer-philosopher/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/how-lightning-network-works/"
+    to: "https://blog.kheai.com/posts/how-lightning-network-works/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/how-to-configure-astropaper-theme/"
+    to: "https://blog.kheai.com/posts/how-to-configure-astropaper-theme/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/how-to-file-income-tax-sole-proprietor-rental-malaysia/"
+    to: "https://blog.kheai.com/posts/how-to-file-income-tax-sole-proprietor-rental-malaysia/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/how-to-integrate-giscus-comments/"
+    to: "https://blog.kheai.com/posts/how-to-integrate-giscus-comments/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/how-to-update-dependencies/"
+    to: "https://blog.kheai.com/posts/how-to-update-dependencies/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/hunting-signals-nostr-zap-intelligence-v0.1/"
+    to: "https://blog.kheai.com/posts/hunting-signals-nostr-zap-intelligence-v0.1/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/individual-playbook-thriving-in-ai-age/"
+    to: "https://blog.kheai.com/posts/individual-playbook-thriving-in-ai-age/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/intelligence-infrastructure-age/"
+    to: "https://blog.kheai.com/posts/intelligence-infrastructure-age/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/kheai-ideation-autonomous-agency/"
+    to: "https://blog.kheai.com/posts/kheai-ideation-autonomous-agency/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/kheai-story-chat-ai-accounting/"
+    to: "https://blog.kheai.com/posts/kheai-story-chat-ai-accounting/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/level-up-edge-of-local-slm-ai/"
+    to: "https://blog.kheai.com/posts/level-up-edge-of-local-slm-ai/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/local-ai-employee-openclaw-gemma-4-llm-wiki-rpi/"
+    to: "https://blog.kheai.com/posts/local-ai-employee-openclaw-gemma-4-llm-wiki-rpi/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/local-bitcoin-economy-sea/"
+    to: "https://blog.kheai.com/posts/local-bitcoin-economy-sea/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/local-first-self-learning-rag-ai-on-rpi/"
+    to: "https://blog.kheai.com/posts/local-first-self-learning-rag-ai-on-rpi/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/lqwd-the-tightning-native-bitcoin-corporation/"
+    to: "https://blog.kheai.com/posts/lqwd-the-tightning-native-bitcoin-corporation/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/managing-lightning-liquidity/"
+    to: "https://blog.kheai.com/posts/managing-lightning-liquidity/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/mastering-gemini-api-2026/"
+    to: "https://blog.kheai.com/posts/mastering-gemini-api-2026/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/maximize-google-gemini-free-tier-for-autonomous-ai-agents/"
+    to: "https://blog.kheai.com/posts/maximize-google-gemini-free-tier-for-autonomous-ai-agents/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/meteor-blaze-dev-hunter-2026-stack-landscape/"
+    to: "https://blog.kheai.com/posts/meteor-blaze-dev-hunter-2026-stack-landscape/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/michael-saylor-bitcoin-tradecraft-from-skeptic-to-strategist/"
+    to: "https://blog.kheai.com/posts/michael-saylor-bitcoin-tradecraft-from-skeptic-to-strategist/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/mind-sovereign-protocol/"
+    to: "https://blog.kheai.com/posts/mind-sovereign-protocol/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/monetizing-lightning-tools-microservices/"
+    to: "https://blog.kheai.com/posts/monetizing-lightning-tools-microservices/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/mongodb-atlas-setup-guide-free-tier/"
+    to: "https://blog.kheai.com/posts/mongodb-atlas-setup-guide-free-tier/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/my-ai-agent-framework-for-raspberry-pi-4b-8gb-ram/"
+    to: "https://blog.kheai.com/posts/my-ai-agent-framework-for-raspberry-pi-4b-8gb-ram/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/no-self-no-other/"
+    to: "https://blog.kheai.com/posts/no-self-no-other/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/nostr-nip-05-verification/"
+    to: "https://blog.kheai.com/posts/nostr-nip-05-verification/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/openclaw-apr-2026-issues-solutions/"
+    to: "https://blog.kheai.com/posts/openclaw-apr-2026-issues-solutions/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/openclaw-for-newbie-capabilities-misconceptions-costs/"
+    to: "https://blog.kheai.com/posts/openclaw-for-newbie-capabilities-misconceptions-costs/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/openclaw-illusion-first-principles-audit-startup-blueprint/"
+    to: "https://blog.kheai.com/posts/openclaw-illusion-first-principles-audit-startup-blueprint/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/plug-and-play-bitcoin-lightning-ai-nodes-in-a-box/"
+    to: "https://blog.kheai.com/posts/plug-and-play-bitcoin-lightning-ai-nodes-in-a-box/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/popebot-build-failed-permission-denied/"
+    to: "https://blog.kheai.com/posts/popebot-build-failed-permission-denied/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/popebot-the-gitops-native-agent-framework/"
+    to: "https://blog.kheai.com/posts/popebot-the-gitops-native-agent-framework/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/pragmatic-dev-prize-hunter-masterclass-in-hacking-hackathons/"
+    to: "https://blog.kheai.com/posts/pragmatic-dev-prize-hunter-masterclass-in-hacking-hackathons/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/predefined-color-schemes/"
+    to: "https://blog.kheai.com/posts/predefined-color-schemes/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/protocol-distillation-resilient-knowledge-architecture/"
+    to: "https://blog.kheai.com/posts/protocol-distillation-resilient-knowledge-architecture/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/prs-transfer-fsmone/"
+    to: "https://blog.kheai.com/posts/prs-transfer-fsmone/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/raspberry-pi-4b-to-host-ai-agent-guide/"
+    to: "https://blog.kheai.com/posts/raspberry-pi-4b-to-host-ai-agent-guide/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/run-popebot-local-qwen-3.5-2b-rpi/"
+    to: "https://blog.kheai.com/posts/run-popebot-local-qwen-3.5-2b-rpi/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/setting-dates-via-git-hooks/"
+    to: "https://blog.kheai.com/posts/setting-dates-via-git-hooks/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/software-vs-ai-agent-and-hybrid-future/"
+    to: "https://blog.kheai.com/posts/software-vs-ai-agent-and-hybrid-future/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/ssm-llp-plt-ultimate-guide-beginners-malaysia/"
+    to: "https://blog.kheai.com/posts/ssm-llp-plt-ultimate-guide-beginners-malaysia/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/ssm-register-sole-proprietor-open-maybank-sme-account/"
+    to: "https://blog.kheai.com/posts/ssm-register-sole-proprietor-open-maybank-sme-account/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/startup-illusion-killer-build-defensible-business-ai-age/"
+    to: "https://blog.kheai.com/posts/startup-illusion-killer-build-defensible-business-ai-age/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/step-by-step-guide-to-setup-popebot-in-my-rpi/"
+    to: "https://blog.kheai.com/posts/step-by-step-guide-to-setup-popebot-in-my-rpi/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/tech-analysis-local-slm-deployment-rpi/"
+    to: "https://blog.kheai.com/posts/tech-analysis-local-slm-deployment-rpi/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/traded-slm-intelligence-for-raw-speed/"
+    to: "https://blog.kheai.com/posts/traded-slm-intelligence-for-raw-speed/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/v8-fatal-upgrade-popebot-v1.2.73-beta.35/"
+    to: "https://blog.kheai.com/posts/v8-fatal-upgrade-popebot-v1.2.73-beta.35/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/vibe-coding-illusion-why-ai-frameworks-dont-replace-deep-tech-knowledge/"
+    to: "https://blog.kheai.com/posts/vibe-coding-illusion-why-ai-frameworks-dont-replace-deep-tech-knowledge/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/what-is-money-really/"
+    to: "https://blog.kheai.com/posts/what-is-money-really/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/why-bitcoin-was-inevitable/"
+    to: "https://blog.kheai.com/posts/why-bitcoin-was-inevitable/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/posts/why-luno-is-best-way-to-buy-bitcoin-in-malaysia/"
+    to: "https://blog.kheai.com/posts/why-luno-is-best-way-to-buy-bitcoin-in-malaysia/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/robots.txt"
+    to: "https://blog.kheai.com/robots.txt"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/rss.xml"
+    to: "https://blog.kheai.com/rss.xml"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/search/"
+    to: "https://blog.kheai.com/search/"
+    status: 301
+    preserve_query_string: true
+  - from: "www.kheai.com/tags/"
+    to: "https://blog.kheai.com/tags/"
+    status: 301
+    preserve_query_string: true
