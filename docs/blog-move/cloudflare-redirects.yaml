@@ -1,0 +1,28 @@
+# Cloudflare Redirect Rules for blog.kheai.com migration
+# Source: www.kheai.com -> blog.kheai.com
+# 
+# Usage:
+# 1. Go to Cloudflare Dashboard > kheai.com zone > Rules > Redirect Rules
+# 2. Create a new "Bulk Redirect" or individual redirect rules
+# 3. Import this file or manually configure the rules
+#
+# Note: This file is for reference/manual import. Cloudflare supports
+# bulk redirects via API or the "Bulk Redirects" feature.
+#
+# For single rule approach, use:
+# - If the hostname is www.kheai.com, redirect all requests to blog.kheai.com
+# - Preserve the path and query string
+
+redirects:
+  # Catch-all: Redirect all www.kheai.com traffic to blog.kheai.com
+  # This handles posts, pages, and all other paths
+  - from: "www.kheai.com/*"
+    to: "https://blog.kheai.com/$1"
+    status: 301
+    preserve_query_string: true
+
+  # Specific post path patterns (examples, the catch-all above handles all)
+  # Posts follow the pattern: /posts/{slug}/
+  # - from: "www.kheai.com/posts/:slug/"
+  #   to: "https://blog.kheai.com/posts/:slug/"
+  #   status: 301
