@@ -15,3 +15,6 @@
 
 # Ignore MDX files
 *.mdx
+# Blog content and generated well-known files are not formatted
+src/content/
+public/.well-known/
