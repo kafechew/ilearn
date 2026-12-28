@@ -185,3 +185,7 @@ To protect your hard-earned title, make it a habit to log your activities increm
 The journey from a Graduate Technologist to a Professional Technologist is a highly rewarding process that challenges you to look at your daily engineering work through a lens of high-level accountability, ethics, and leadership.
 
 If you have the three years of experience ready, don't stall. Clean up your project portfolios, focus heavily on framing your technical ownership, and take the leap. The professional recognition and the doors it opens across the Malaysian tech ecosystem are well worth the effort.
+
+---
+
+*Also by me: if clients pay you late, [KheAI](https://kheai.com/) has a free [invoice maker](https://kheai.com/guides/freelance-invoice-malaysia#inv), [receipt maker](https://kheai.com/guides/payment-receipt-maker-malaysia#rc) and [statement of account maker](https://kheai.com/guides/statement-of-account-malaysia#sa). Each makes a PDF in your browser.*
