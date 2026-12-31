@@ -68,7 +68,7 @@ An LLP is a hybrid business structure—partnership, part company.
 - Within 3 months of business start  
 - Future years: submit 30 days *before* accounting period starts 
 - A new LLP still has to file CP204. The new-business exemption from paying estimates is for companies, not LLPs. Ask HASiL if your first accounting period is shorter than 6 months or the LLP has not started business
-- Pay tax via 12 equal instalments (starting month 2 or 6)  
+- Pay the estimate in monthly instalments. YA2027: an existing LLP pays one instalment fewer than the months in its basis period (11 for a 12-month year), starting in month 2. From YA2028 they start in month 1. A new LLP starts in month 6, so it has fewer than 12
 - Penalties for late/missing submissions can reach RM 20k + imprisonment 
 
 **Example Scenario:**
