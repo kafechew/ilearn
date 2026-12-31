@@ -408,10 +408,6 @@ redirects:
     to: "https://blog.kheai.com/posts/how-to-configure-astropaper-theme/"
     status: 301
     preserve_query_string: true
-  - from: "www.kheai.com/posts/how-to-file-income-tax-sole-proprietor-rental-malaysia/"
-    to: "https://blog.kheai.com/posts/how-to-file-income-tax-sole-proprietor-rental-malaysia/"
-    status: 301
-    preserve_query_string: true
   - from: "www.kheai.com/posts/how-to-integrate-giscus-comments/"
     to: "https://blog.kheai.com/posts/how-to-integrate-giscus-comments/"
     status: 301
@@ -558,14 +554,6 @@ redirects:
     preserve_query_string: true
   - from: "www.kheai.com/posts/software-vs-ai-agent-and-hybrid-future/"
     to: "https://blog.kheai.com/posts/software-vs-ai-agent-and-hybrid-future/"
-    status: 301
-    preserve_query_string: true
-  - from: "www.kheai.com/posts/ssm-llp-plt-ultimate-guide-beginners-malaysia/"
-    to: "https://blog.kheai.com/posts/ssm-llp-plt-ultimate-guide-beginners-malaysia/"
-    status: 301
-    preserve_query_string: true
-  - from: "www.kheai.com/posts/ssm-register-sole-proprietor-open-maybank-sme-account/"
-    to: "https://blog.kheai.com/posts/ssm-register-sole-proprietor-open-maybank-sme-account/"
     status: 301
     preserve_query_string: true
   - from: "www.kheai.com/posts/startup-illusion-killer-build-defensible-business-ai-age/"
