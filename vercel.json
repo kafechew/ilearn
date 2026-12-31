@@ -1,0 +1,35 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    {
+      "source": "/posts/ssm-llp-plt-ultimate-guide-beginners-malaysia",
+      "destination": "https://kheai.com/blog/llp-plt-malaysia-guide-cash-flow",
+      "statusCode": 301
+    },
+    {
+      "source": "/posts/ssm-llp-plt-ultimate-guide-beginners-malaysia/",
+      "destination": "https://kheai.com/blog/llp-plt-malaysia-guide-cash-flow",
+      "statusCode": 301
+    },
+    {
+      "source": "/posts/how-to-file-income-tax-sole-proprietor-rental-malaysia",
+      "destination": "https://kheai.com/blog/sole-proprietor-rental-income-tax-malaysia",
+      "statusCode": 301
+    },
+    {
+      "source": "/posts/how-to-file-income-tax-sole-proprietor-rental-malaysia/",
+      "destination": "https://kheai.com/blog/sole-proprietor-rental-income-tax-malaysia",
+      "statusCode": 301
+    },
+    {
+      "source": "/posts/ssm-register-sole-proprietor-open-maybank-sme-account",
+      "destination": "https://kheai.com/blog/register-sole-proprietorship-ssm-malaysia",
+      "statusCode": 301
+    },
+    {
+      "source": "/posts/ssm-register-sole-proprietor-open-maybank-sme-account/",
+      "destination": "https://kheai.com/blog/register-sole-proprietorship-ssm-malaysia",
+      "statusCode": 301
+    }
+  ]
+}
