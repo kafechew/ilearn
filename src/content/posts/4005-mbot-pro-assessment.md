@@ -135,3 +135,7 @@ If your case study project involves migrating a massive legacy system to the clo
 ## The Bottom Line
 
 The MBOT assessment is deliberately designed to filter out standard practitioners from true professionals. Approach the written test with immense regulatory respect, and treat the interview as a peer-level defense of your engineering philosophy. Build your presentation around verifiable facts, embrace a culture of rigorous double-checking, and let your technical track record speak for itself.
+
+---
+
+*Also by me: if clients pay you late, [KheAI](https://kheai.com/) has a free [invoice maker](https://kheai.com/guides/freelance-invoice-malaysia#inv), [receipt maker](https://kheai.com/guides/payment-receipt-maker-malaysia#rc) and [statement of account maker](https://kheai.com/guides/statement-of-account-malaysia#sa). Each makes a PDF in your browser.*

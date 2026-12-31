@@ -128,3 +128,7 @@ Whether you’re starting with RM3 or RM3000, Luno is the place to begin. And wi
 > kheAI is a minimalist Bitcoin-native startup in Malaysia.  
 > We believe in freedom through sovereignty, education through stories, and commerce through sats.  
 > Join our journey at [kheai.com](https://kheai.com)
+
+---
+
+*Also by me: if clients pay you late, [KheAI](https://kheai.com/) has a free [invoice maker](https://kheai.com/guides/freelance-invoice-malaysia#inv), [receipt maker](https://kheai.com/guides/payment-receipt-maker-malaysia#rc) and [statement of account maker](https://kheai.com/guides/statement-of-account-malaysia#sa). Each makes a PDF in your browser.*

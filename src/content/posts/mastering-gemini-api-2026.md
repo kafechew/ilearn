@@ -145,3 +145,6 @@ If you are building Retrieval-Augmented Generation (RAG) pipelines, the embeddin
 3. **For Next-Gen Applications:** Use `Gemini Embedding 2`. This natively multimodal model allows you to map completely different data types into a single vector space. You can literally use a text prompt to search across a database of MP4 videos, audio clips, and PDFs.
 4. **Save on Vector Storage:** Both modern models utilize Matryoshka Representation Learning (MRL). This allows you to dynamically scale down your vector output dimensions (e.g., from 3072 down to 768 or 256) to save massive amounts of cloud storage costs while maintaining high accuracy.
 
+---
+
+*Also by me: if clients pay you late, [KheAI](https://kheai.com/) has a free [invoice maker](https://kheai.com/guides/freelance-invoice-malaysia#inv), [receipt maker](https://kheai.com/guides/payment-receipt-maker-malaysia#rc) and [statement of account maker](https://kheai.com/guides/statement-of-account-malaysia#sa). Each makes a PDF in your browser.*
