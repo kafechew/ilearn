@@ -3,6 +3,7 @@ title: How I Registered Sole Proprietor and Opened a Maybank SME Account in Mala
 author: Kai
 pubDatetime: 2025-06-24T11:00:00+08:00
 slug: ssm-register-sole-proprietor-open-maybank-sme-account
+modDatetime: 2027-01-01T00:00:00+08:00
 featured: false
 draft: false
 tags:
@@ -13,6 +14,8 @@ tags:
   - compliance
 description: A step-by-step walkthrough of how I legally registered kheAI Commerce as a sole prop in Malaysia, opened a Maybank SME account, and used it to manage Lightning, Airbnb, and AI revenue professionally.
 ---
+
+> **Updated 1 January 2027.** I removed the bank account details. SSM registration records a business name. It is not a licence for short-stay letting or for any crypto or payment activity, so check what else your own work needs.
 
 ## 🎯 Why I Registered kheAI Commerce
 
@@ -26,7 +29,7 @@ I founded **kheAI Commerce** to operate a lean, AI-enabled, Bitcoin-native busin
 
 I needed to:
 
-- ✅ Legalize my income with **SSM registration**
+- ✅ Register my business with **SSM**
 - ✅ Open a **Maybank SME First Account**
 - ✅ Separate business and personal cashflows
 - ✅ Accept rental, freelance, Lightning, and digital revenue into one transparent account
@@ -106,15 +109,9 @@ If your Ezbiz account is already activated, **no physical presence is needed**.
 
 ---
 
-### 💳 Account Details
+### 💳 After Opening
 
-| Field           | Info                        |
-|------------------|-----------------------------|
-| Account Name     | `kheAI Commerce`            |
-| Bank             | Maybank                     |
-| Account Number   | `562889176825`              |
-
-You can now receive FPX, DuitNow QR, Bitcoin-converted fiat, and more.
+The account takes FPX, DuitNow QR and ordinary transfers. Give your account number only to people who are about to pay you.
 
 ---
 
@@ -127,16 +124,7 @@ You can now receive FPX, DuitNow QR, Bitcoin-converted fiat, and more.
 | AI Consulting  | Paid via FPX, DuitNow, LN            |
 | IoT Clients    | Direct transfer or invoice payment   |
 
-> 🧾 All invoices now include kheAI Commerce & Maybank account number
-
----
-
-### Sample Tenant Message
-
-> Hi, I’ve registered kheAI Commerce to streamline operations and improve financial transparency.  
-> Please send your rental starting **June 23** to:  
-> **Maybank 562889176825 (KHEAI COMMERCE)**  
-> This supports LHDN compliance and helps maintain clean books. Thank you!
+> 🧾 Invoices now carry the business name and its account
 
 ---
 
@@ -181,9 +169,9 @@ And log expenses:
 
 As a **sole prop**, I can use my own home:
 
-- Airbnb & room rentals done legally
+- Airbnb and room rentals may need permission from the local council or building management: check first
 - Utilities, repairs, and upkeep can be partially deducted
-- All rental routed through kheAI for:
+- Paying rent into a business account does not by itself turn it into business income for tax. I keep it there for:
   - Transparent accounting
   - LHDN e-B filing
   - SME loan / credit card eligibility
@@ -197,7 +185,6 @@ Setting up kheAI Commerce helped me:
 - 💳 Receive income from multiple sources professionally
 - 📈 Track everything transparently
 - ⚖️ File business taxes (e-B) properly
-- ⚡ Route Bitcoin income legally
 - 💼 Start applying for future credit, grants, and SME incentives
 
 > 📢 If you're building a microbusiness, Bitcoin-based service, or decentralized AI stack — register your sole prop and get your bank in order.

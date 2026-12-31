@@ -3,6 +3,7 @@ title: LLP/PLT Ultimate Guide for Beginners
 author: Kai
 pubDatetime: 2025-06-18T10:00:00Z
 slug: ssm-llp-plt-ultimate-guide-beginners-malaysia
+modDatetime: 2027-01-01T00:00:00+08:00
 featured: false
 draft: false
 tags:
@@ -17,6 +18,8 @@ description: A step-by-step walk-through for setting up, operating, and closing 
 
 # 🏢 Limited Liability Partnership (LLP/PLT) Ultimate Guide – Malaysia
 
+> **Updated 1 January 2027.** I corrected the tax rates, the CP204 rule, the tax on payouts to partners, the limit of liability and the law behind e-BOS. Rules change: check with SSM and HASiL before you act.
+
 This is a comprehensive yet beginner‑friendly guide to setting up, running, and winding up a Limited Liability Partnership (LLP), also known as *Perkongsian Liabiliti Terhad* (PLT), in Malaysia.
 
 ---
@@ -26,9 +29,9 @@ This is a comprehensive yet beginner‑friendly guide to setting up, running, an
 An LLP is a hybrid business structure—partnership, part company.
 
 - **Separate legal entity**: the LLP can own assets and enter into contracts in its name  
-- **Limited liability**: partners don’t risk personal assets beyond their capital contribution  
+- **Limited liability**: partners are generally not personally liable for the LLP’s debts, but a partner stays liable for their own wrongful acts or omissions
 - **Perpetual succession**: continues even if partners change   
-- **Flexible management and taxation**: profits taxed at LLP level, distributed profits are tax‑free   
+- **Flexible management and taxation**: profits are taxed at LLP level. From YA2026, individual partners may also pay 2% on profit payouts above RM100,000 a year
 
 ---
 
@@ -36,7 +39,7 @@ An LLP is a hybrid business structure—partnership, part company.
 
 - **Low setup cost** (~RM 500 vs RM 1,500+ for Sdn. Bhd.)  
 - **Simpler compliance** with fewer formalities  
-- **Tax-efficient**: lower tax rates and no tax on distributions 
+- **Possible tax saving**: a qualifying LLP gets lower rates on its first RM600,000 of chargeable income
 
 ---
 
@@ -59,17 +62,17 @@ An LLP is a hybrid business structure—partnership, part company.
 
 ### a) Register for Tax (Form CP600):
 - Do this via **LHDN e-Daftar**
-- After successful registration, LHDN will issue a letter with your **Income Tax Number** (No. Cukai Pendapatan), which will look something like this: `PT 02970222209`.
+- After successful registration, LHDN will issue a letter with your **Income Tax Number** (No. Cukai Pendapatan), which will look starting with `PT`.
 
 ### b) File Tax Estimate (Form CP204):
 - Within 3 months of business start  
 - Future years: submit 30 days *before* accounting period starts 
-- SMEs may defer initial CP204 filings  
+- A new LLP still has to file CP204. The new-business exemption from paying estimates is for companies, not LLPs. Ask HASiL if your first accounting period is shorter than 6 months or the LLP has not started business
 - Pay tax via 12 equal instalments (starting month 2 or 6)  
 - Penalties for late/missing submissions can reach RM 20k + imprisonment 
 
 **Example Scenario:**
-* **Moopt PLT Established:** 07.10.2021
+* **Example PLT Established:** 07.10.2021
 * **Business Commenced:** 01.04.2022
 * **First Accounting Period End:** 31.12.2022 (9 months)
 * **e-CP204 Submission Deadline for Year of Assessment 2022:** 30.06.2022
@@ -87,7 +90,7 @@ You can submit your tax estimation online. This video provides a step-by-step gu
 
 ### c) File Annual Tax Return (Form PT):
 - Due within 7 months post year-end (an extension to 8 months is often given for e-filing).
-- LLP tax rate: 24%, SMEs get 19% on first RM 500k   
+- Tax rate from YA2026: a qualifying LLP pays 15% on the first RM150,000, 17% on the next RM450,000 and 24% above RM600,000. It qualifies only with capital contribution of RM2.5 million or less, gross business income of RM50 million or less, and if it meets the ownership conditions. Other LLPs pay 24%
 - **Submission Portal:** [MyTax Portal](https://mytax.hasil.gov.my/)
 
 **How to File:**
@@ -104,7 +107,7 @@ You can submit your tax estimation online. This video provides a step-by-step gu
 
 1. **Register as employer** with LHDN 
   - **Online Registration:** [LHDN e-Daftar for Employers](https://edaftar.hasil.gov.my/majikan/dafemajikan.php) 
-  - You will receive an **Employer Reference Number** (No. Rujukan Majikan), e.g., `E 09176982508`.
+  - You will receive an **Employer Reference Number** (No. Rujukan Majikan), which starts with `E`.
   - Prepare Job Offer & Verification Letters
   - issue Forms E & CP8D by March 31 annually  
 2. **Register with KWSP (EPF)**: within 7 days of hiring  
@@ -131,7 +134,7 @@ You can submit your tax estimation online. This video provides a step-by-step gu
       * Go to the "Registration" tab to complete employer and employee details.
       * Download the system-generated forms (SIP Forms 1 & 2), sign/chop them.
       * Upload the signed forms along with other supporting documents.
-  4.  You will receive an **Employer Code**, e.g., `B3202110628B`.
+  4.  You will receive an **Employer Code**.
 4. **Deduct monthly PCB/MTD** via e-PCB or payroll system (the mandatory monthly income tax deduction from an employee's salary.)  
   * For employers without a payroll system, LHDN provides the **e-PCB system** to calculate, store employee data, and submit MTD payments online.
   * **e-Data PCB:** For employers with payroll systems to upload employee MTD data (CP39 text file). Requires account activation by calling LHDN.
@@ -218,11 +221,11 @@ Three options: (1) voluntary winding-up, (2) SSM strike-off, (3) court-ordered.
 From **30 May 2025**, **all LLP/PLT in Malaysia** must submit or update their **Beneficial Ownership (BO)** information through SSM’s **e‑BOS** system via SSM4U.
 
 ### 🛠️ What is e‑BOS?
-e‑BOS is an **online portal** for notifying, updating, or rectifying BO and senior management details under the *Companies Act 2016*.
+e‑BOS is an **online portal** for notifying, updating, or rectifying BO and senior management details under the *Limited Liability Partnerships Act 2012*.
 
 ### 📅 Key Deadlines & Requirements
 - **Mandatory from 30 May 2025** for all LLP/PLT  
-- Non‑compliance penalty: **RM 500/day until rectified**   
+- Not lodging is an offence with fines: check the current amounts with SSM
 - Submission is **instant approval**, except for rectifications that require review 
 
 ### ✅ How to Use e‑BOS (Summary)
@@ -258,7 +261,6 @@ e‑BOS is an **online portal** for notifying, updating, or rectifying BO and se
 Maintaining accurate financial records is crucial for tax filing and business analysis.
 
 * **Non-operating Income:** Grants received are considered other revenue and may be taxable.
-* **Accounting Template Resource:** The user provided a link to a Google Sheet template, which could serve as a starting point for manual bookkeeping. [Link to Google Sheet](https://docs.google.com/spreadsheets/d/1vCJCnrKsvrCIXR_0-mrSRrOIr_vWVMOO/edit#gid=1301225604)
 
 ### b. Audit
 
@@ -294,8 +296,8 @@ Thanks in advance.
 
 - Use SSM MyLLP for most tasks—portal is essential  
 - Keep a simple Google Sheet for bookkeeping  
-- SMEs (under RM 2.5 m capital) enjoy reduced rates & deferments 
-- Debate with professionals? Professionals are great for peace of mind, not must-haves—avoid penalties  
+- Check whether your LLP qualifies for the lower rates (section 4c)
+- If you are unsure about a filing, pay a tax agent or company secretary: a missed one costs more
 
 ---
 
