@@ -3,6 +3,7 @@ title: How I Filed My Personal Income Tax as a Sole Proprietor with Rental Incom
 author: Kai
 pubDatetime: 2025-06-17T10:00:00Z
 slug: how-to-file-income-tax-sole-proprietor-rental-malaysia
+modDatetime: 2027-01-01T00:00:00+08:00
 featured: false
 draft: false
 tags:
@@ -14,6 +15,8 @@ description: A complete walk-through of how I filed my income tax in Malaysia fo
 ---
 
 # 🧾 How I Filed My Income Tax (YA 2024)
+
+> **Corrected 1 January 2027.** My ledger adds up to RM1,593.42, not the RM1,492.47 I first showed and filed. The tables below now use RM1,593.42. Do not copy the business loss: expenses of a business with no activity may not be deductible at all. Without the loss my chargeable income would be RM53.36, and the tax would still be RM0. Ask a tax agent about your own case.
 
 This is a detailed breakdown of how I, a Malaysian sole proprietor with rental income, filed my personal tax for **Year of Assessment 2024**.
 
@@ -82,8 +85,8 @@ All expenses were funded by *Owner Deposits*. I ensured the business bank balanc
 | Description     | Amount (RM) |
 |-----------------|-------------|
 | Revenue         | 0.00        |
-| Expenses        | 1,492.47    |
-| Net Loss        | **(1,492.47)** |
+| Expenses        | 1,593.42    |
+| Net Loss        | **(1,593.42)** |
 
 ---
 
@@ -96,8 +99,8 @@ All expenses were funded by *Owner Deposits*. I ensured the business bank balanc
 | Liabilities & Equity         | RM        |
 |------------------------------|-----------|
 | Owner’s Capital Contribution | 1,000.00  |
-| Retained Earnings (Loss)     | (1,492.47)|
-| Accumulated Owner Top-ups    | 1,492.47  |
+| Retained Earnings (Loss)     | (1,593.42)|
+| Accumulated Owner Top-ups    | 1,593.42  |
 | **Total Equity**             | 1,000.00  |
 
 ---
@@ -133,8 +136,8 @@ All expenses were funded by *Owner Deposits*. I ensured the business bank balanc
 | Description            | Amount (RM) |
 |------------------------|-------------|
 | Net Rental Income      | 11,640.00   |
-| Business Profit/Loss   | (1,492.47)  |
-| Total Statutory Income | 10,147.53   |
+| Business Profit/Loss   | (1,593.42)  |
+| Income after the loss  | 10,046.58   |
 | Less: Total Reliefs    | (11,586.64) |
 | **Chargeable Income**  | **RM 0.00** |
 
@@ -146,7 +149,7 @@ All expenses were funded by *Owner Deposits*. I ensured the business bank balanc
 2. Log in with NRIC & password
 3. Select **e-Filing > e-B (Form B)** for YA 2024
 4. Fill in:
-   - Section 4(a): Business loss RM 1,492.47
+   - Section 4(a): Business loss (I entered RM 1,492.47; see the correction above)
    - Section 4(d): Rental income RM 11,640
    - Tax reliefs
 5. Submit before **30 June 2025**
@@ -172,7 +175,7 @@ Things I plan to improve for YA 2025:
 | Item                        | Amount (RM) |
 |-----------------------------|-------------|
 | Rental Income               | 11,640.00   |
-| Sole Prop Net Loss          | (1,492.47)  |
+| Sole Prop Net Loss          | (1,593.42)  |
 | Total Reliefs               | 11,586.64   |
 | Chargeable Income           | **0.00**    |
 | Tax Payable                 | **RM 0.00** |
